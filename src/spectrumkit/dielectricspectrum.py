@@ -647,7 +647,7 @@ class Current(AnalysisBase):
     r"""Current time series from md trajectory.
 
     This module, given a molecular dynamics trajectory, produces a time series of the
-    curren of the atomgroup and the whole system.
+    current of the atomgroup and the whole system.
 
     :math:`\mathbf{P} = \sum_i q_i \mathbf{r}_i`, where :math:`q_i` and
     :math:`\mathbf{r}_i` are the charge and position of atom :math:`i`, respectively.
